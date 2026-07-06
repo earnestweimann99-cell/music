@@ -1,0 +1,6 @@
+{
+  "name": "Audio Extractor",
+  "description": "A elegant and powerful client-side utility to extract high-fidelity WAV audio from video files entirely within your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
